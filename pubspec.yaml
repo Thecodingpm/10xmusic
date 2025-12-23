@@ -1,0 +1,82 @@
+name: music
+description: "10xMusic - Streaming App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Spotify API
+  spotify: ^0.13.1
+  
+  # YouTube Audio Extraction
+  youtube_explode_dart: ^3.0.0
+  
+  # Audio Playback
+  just_audio: ^0.9.36
+  just_audio_background: ^0.0.1-beta.11
+  audio_service: ^0.18.12
+  audio_session: ^0.1.18
+  
+  # Database & Storage
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Networking & Caching
+  http: ^1.1.0
+  cached_network_image: ^3.3.0
+  
+  # UI & Utilities
+  cupertino_icons: ^1.0.2
+  intl: ^0.18.1
+  flutter_slidable: ^3.0.1
+  shimmer: ^3.0.0
+  
+  # Permissions
+  permission_handler: ^11.0.1
+  url_launcher: ^6.3.2
+  app_links: ^6.4.1
+  shared_preferences: ^2.5.3
+  flutter_local_notifications: ^19.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.6
+
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+  web:
+    generate: true
+    image_path: "assets/icon/icon.png"
+    background_color: "#hex_code"
+    theme_color: "#hex_code"
+  windows:
+    generate: true
+    image_path: "assets/icon/icon.png"
+    icon_size: 48 # min:48, max:256, default: 48
+  macos:
+    generate: true
+    image_path: "assets/icon/icon.png"
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
